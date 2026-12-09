@@ -217,6 +217,7 @@
 0.0.0.0 api.autopilothq.com
 0.0.0.0 api.croct.io
 0.0.0.0 api.june.so
+0.0.0.0 api.trackship.shipengine.com
 0.0.0.0 api.wipmania.com
 0.0.0.0 aplus.alibaba.com
 0.0.0.0 app.optibase.io
@@ -335,6 +336,7 @@
 0.0.0.0 cimage.adobe.com
 0.0.0.0 ck.connatix.com
 0.0.0.0 click.appinthestore.com
+0.0.0.0 click.linkadx.com
 0.0.0.0 clicks.dealer.com
 0.0.0.0 clicks.tyuwq.com
 0.0.0.0 clicktracker.iscan.nl
@@ -1019,6 +1021,7 @@
 0.0.0.0 secure-stats.pingdom.com
 0.0.0.0 secure.merchantadvantage.com
 0.0.0.0 seg.sharethis.com
+0.0.0.0 server.fuse.analytics-engine.com
 0.0.0.0 session.bugsnag.kindle.amazon.dev
 0.0.0.0 session.timecommerce.net
 0.0.0.0 sessions.embeddables.com

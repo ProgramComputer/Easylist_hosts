@@ -251,6 +251,8 @@
 0.0.0.0 xapi.juicyads.com
 0.0.0.0 yield-op-idsync.live.streamtheworld.com
 0.0.0.0 zv.7vid.net
+0.0.0.0 maple-grid.quiet-amber-cdn-63.workers.dev
+0.0.0.0 maple-quill.nova-echo-cdn-34.workers.dev
 0.0.0.0 ad.intl.xiaomi.com
 0.0.0.0 ad.xiaomi.com
 0.0.0.0 d10ce3z4vbhcdd.cloudfront.net
@@ -1031,6 +1033,7 @@
 0.0.0.0 d3lliyjbt3afgo.cloudfront.net
 0.0.0.0 d3ln1qrnwms3rd.cloudfront.net
 0.0.0.0 d3lppnezw695ey.cloudfront.net
+0.0.0.0 d3ltremmfnj4zh.cloudfront.net
 0.0.0.0 d3lvr7yuk4uaui.cloudfront.net
 0.0.0.0 d3lw2k94jnkvbs.cloudfront.net
 0.0.0.0 d3lwdybbvxc4v9.cloudfront.net
