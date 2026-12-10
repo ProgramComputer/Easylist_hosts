@@ -412,6 +412,7 @@
 0.0.0.0 re-ads.com
 0.0.0.0 realtimely.io
 0.0.0.0 reportic.app
+0.0.0.0 resjscdn.com
 0.0.0.0 rezync.com
 0.0.0.0 rfpx1.com
 0.0.0.0 rkdms.com
@@ -1339,6 +1340,7 @@
 0.0.0.0 loader-cdn.azureedge.net
 0.0.0.0 loader.mantis-intelligence.com
 0.0.0.0 log-pq.shopfully.cloud
+0.0.0.0 log.ablyft.com
 0.0.0.0 log.aimtell.com
 0.0.0.0 log.aliyuncs.com
 0.0.0.0 log.cookieyes.com
@@ -3197,6 +3199,7 @@
 0.0.0.0 dd.nytimes.com
 0.0.0.0 dd.reuters.com
 0.0.0.0 dd.viator.com
+0.0.0.0 dd.vinted.lt
 0.0.0.0 ddome-tag.blablacar.com
 0.0.0.0 discover-metrics.cloud.seek.com.au
 0.0.0.0 dls-account.di.atlas.samsung.com
@@ -3355,6 +3358,7 @@
 0.0.0.0 jumbo.zomato.com
 0.0.0.0 jzq915.playmobil.com
 0.0.0.0 k.qwant.com
+0.0.0.0 k7v3q2.vinted.com
 0.0.0.0 kape.dataplane.rudderstack.com
 0.0.0.0 kinesis.us-east-1.analytics.edmentum.com
 0.0.0.0 kqefj.clearstem.com
@@ -3378,6 +3382,7 @@
 0.0.0.0 logger007.cam4.com
 0.0.0.0 logging.api.intuit.com
 0.0.0.0 loglady.kiwi.com
+0.0.0.0 logs-ingress.svc.vinted.com
 0.0.0.0 logs.hotstar.com
 0.0.0.0 logs.naukri.com
 0.0.0.0 logs.netflix.com
@@ -3402,6 +3407,7 @@
 0.0.0.0 megatron.igraal.com
 0.0.0.0 metis.truecaller.com
 0.0.0.0 metrics-a.wbx2.com
+0.0.0.0 metrics-ingress-web.svc.vinted.com
 0.0.0.0 metrics.audius.co
 0.0.0.0 metrics.bangbros.com
 0.0.0.0 metrics.camsoda.com
@@ -3418,6 +3424,7 @@
 0.0.0.0 metrics.syf.com
 0.0.0.0 metrics.ted.com
 0.0.0.0 metrics.th.gl
+0.0.0.0 metrics.vinted.lt
 0.0.0.0 metricsishare.rediff.com
 0.0.0.0 mi.grubhub.com
 0.0.0.0 midas.chase.com
