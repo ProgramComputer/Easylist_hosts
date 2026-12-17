@@ -99,6 +99,7 @@
 0.0.0.0 cdn.ad.page
 0.0.0.0 cdn.biff.travel
 0.0.0.0 cdn.csyndication.com
+0.0.0.0 cdn.tds.bid
 0.0.0.0 cdn.thrad.ai
 0.0.0.0 cdn22904910.ahacdn.me
 0.0.0.0 cdn54405831.ahacdn.me
@@ -144,6 +145,7 @@
 0.0.0.0 hb.yahoo.net
 0.0.0.0 hbid.ams3.cdn.digitaloceanspaces.com
 0.0.0.0 hvdt8.chimeratool.com
+0.0.0.0 instruments.tds.bid
 0.0.0.0 j.bids.ws
 0.0.0.0 js.kkraw.com
 0.0.0.0 js.manga1001.win
@@ -171,6 +173,7 @@
 0.0.0.0 ogads-pa.googleapis.com
 0.0.0.0 omegadblocker.com
 0.0.0.0 onlinepromogift.com
+0.0.0.0 openrtb.tds.bid
 0.0.0.0 optimizer.apiswidget.com
 0.0.0.0 ourdreamstaticpages.pages.dev
 0.0.0.0 out.betforce.io
