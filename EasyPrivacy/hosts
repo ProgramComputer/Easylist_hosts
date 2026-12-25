@@ -3393,6 +3393,8 @@
 0.0.0.0 log.hypebeast.com
 0.0.0.0 log.klook.com
 0.0.0.0 log.quora.com
+0.0.0.0 log.shortbread.analytics.console.aws.a2z.com
+0.0.0.0 log.shortbread.console.api.aws
 0.0.0.0 log.snapdeal.com
 0.0.0.0 log.strawpoll.com
 0.0.0.0 log.webnovel.com
@@ -3770,6 +3772,8 @@
 0.0.0.0 tms.hft.greenchef.com
 0.0.0.0 tms.hft.hellofresh.com
 0.0.0.0 tongji-res.meizu.com
+0.0.0.0 tools.shortbread.analytics.console.aws.a2z.com
+0.0.0.0 tools.shortbread.panorama.console.api.aws
 0.0.0.0 top.wn.com
 0.0.0.0 touch.myntra.com
 0.0.0.0 tr.api.fanbyte.com
